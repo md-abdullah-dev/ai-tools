@@ -1,5 +1,5 @@
 /* Service Worker — Free AI Tools directory (GitHub Pages) */
-const CACHE = 'ai-tools-v1';
+const CACHE = 'ai-tools-v2';
 const CORE = ['index.html', 'assets/manifest.webmanifest', 'assets/icon-192.png', 'assets/icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
